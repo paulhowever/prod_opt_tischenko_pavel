@@ -14,5 +14,5 @@ lab3/lab3/bench_out/
 lab3/lab3/experiments/
 
 # локальные IDE и легаси-копия lab1 (есть исходный lab1/ на верхнем уровне)
-lab1/.idea/
+.idea/
 lab1/lab1/
